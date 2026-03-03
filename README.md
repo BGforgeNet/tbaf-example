@@ -21,7 +21,7 @@ If you want to just try TBAF:
 
 ### Usage in existing mods
 
-No all these steps arent's strictly necessary for using TBAF, but you'll save yourself some headache by following them.
+Not all these steps arent's strictly necessary for using TBAF, but you'll save yourself some headache by following them.
 
 1. Install [Node.js](https://nodejs.org/en/download).
 1. Install [pnpm](https://pnpm.io/installation).
