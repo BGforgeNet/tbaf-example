@@ -1,5 +1,5 @@
-import { LOCALS } from "ielib";
-import { FaceObject, Global, LastSeenBy, LevelGT, LevelLT, Myself, NearestEnemyOf, Player1, ReallyForceSpell, ReallyForceSpellRES, See, SetGlobal, SmallWait, StartDialog, WIZARD_ARMOR, WIZARD_SHIELD } from "ielib/bg2";
+import { LOCALS } from "@bgforge/iets";
+import { FaceObject, Global, LastSeenBy, LevelGT, LevelLT, Myself, NearestEnemyOf, Player1, ReallyForceSpell, ReallyForceSpellRES, See, SetGlobal, SmallWait, StartDialog, WIZARD_ARMOR, WIZARD_SHIELD } from "@bgforge/iets/bg2";
 import { actSpellTrigger, LVAR_castSpellTrigger, LVAR_doomed } from './lib';
 
 

@@ -1,5 +1,5 @@
-import { LOCALS } from "ielib"
-import { DisplayString, Myself, ReallyForceSpellRES, SetGlobal } from "ielib/bg2"
+import { LOCALS, tlk } from "@bgforge/iets"
+import { DisplayString, Myself, ReallyForceSpellRES, SetGlobal } from "@bgforge/iets/bg2"
 
 /** Doomed! */
 export const LVAR_doomed = "doomed"
@@ -9,7 +9,7 @@ export const LVAR_castSpellTrigger = "SpellTrigger"
 
 /** Common spell trigger actions */
 export function actSpellTrigger() {
-    DisplayString(Myself, 39968)    // ~Spell Trigger - Fired~
+    DisplayString(Myself, tlk(39968))    // ~Spell Trigger - Fired~
     ReallyForceSpellRES("WM_LUCK", Myself)
     SetGlobal(LVAR_castSpellTrigger, LOCALS, 1)
 }
