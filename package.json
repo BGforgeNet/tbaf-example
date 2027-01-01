@@ -4,19 +4,20 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "lint": "eslint script.tbaf lib.ts",
+    "test": "pnpm lint && tsc --noEmit && fgtp script.tbaf --save"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.4",
-    "@eslint/js": "^9.39.3",
-    "eslint": "^9.39.3",
-    "typescript-eslint": "^8.56.1"
+    "@bgforge/transpile": "0.6.0",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
   },
   "dependencies": {
-    "@bgforge/iets": "^0.3.2",
-    "mymod": "link:"
+    "@bgforge/iets": "^0.6.0"
   }
 }

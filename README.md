@@ -7,7 +7,7 @@ An example/template IE mod project setup for [TBAF](https://forums.bgforge.net/v
 
 If you want to just try TBAF:
 
-1. Install [Node.js](https://nodejs.org/en/download).
+1. Install [Node.js 24 LTS](https://nodejs.org/en/download).
 1. Install [pnpm](https://pnpm.io/installation).
 1. Clone and install dependencies:
    ```bash
@@ -15,7 +15,11 @@ If you want to just try TBAF:
    cd tbaf-example
    pnpm i
    ```
-1. Open [script.tbaf](script.tbaf) in VScode.
+1. Run `pnpm test` to lint and compile [script.tbaf](script.tbaf), then open the generated `script.baf`.
+
+To compile from VS Code:
+
+1. Open [script.tbaf](script.tbaf) in VS Code.
 1. Use `CTLR-R`, or "BGforge MLS: compile" command from command menu.
 1. Check out the resulting `script.baf`.
 
@@ -23,9 +27,9 @@ If you want to just try TBAF:
 
 Not all these steps arent's strictly necessary for using TBAF, but you'll save yourself some headache by following them.
 
-1. Install [Node.js](https://nodejs.org/en/download).
+1. Install [Node.js 24 LTS](https://nodejs.org/en/download).
 1. Install [pnpm](https://pnpm.io/installation).
-1. Copy over [package.json](package.json). Edit `name` field.
+1. Copy over [package.json](package.json) and [tsconfig.json](tsconfig.json). Edit the package name.
 1. Run `pnpm install` in mod directory. This installs npm packages specified in `package.json`.
 1. Install VScode [ESlint extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), copy
    over [eslint.config.mjs](eslint.config.mjs). That helps VScode to point out some errors in TS code.
