@@ -1,0 +1,3 @@
+minimumReleaseAgeExclude:
+  # The example tracks this released compiler as soon as the package is published.
+  - '@bgforge/transpile@0.6.1'
